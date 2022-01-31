@@ -24,8 +24,8 @@
     "node": "14.x"
   },
   "scripts": {
-    "start": "node -r esm sever",
-    "dev": "cross-env NODE_ENV=development DEBUG=configuration-migrator:* node -r esm sever",
+    "start": "node init && node -r esm sever",
+    "dev": "node init && cross-env NODE_ENV=development DEBUG=configuration-migrator:* node -r esm sever",
     "prod": "cross-env NODE_ENV=production node -r esm sever",
     "watch:dev": "nodemon",
     "lint": "eslint"
