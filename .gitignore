@@ -6,3 +6,5 @@
 /backend/server/InternalFiles/TrackingWorkSheet.xlsx
 /backend.zip
 /frontend.zip
+config.bat
+node_modules

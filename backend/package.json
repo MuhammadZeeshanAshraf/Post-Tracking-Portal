@@ -21,8 +21,8 @@
     ]
   },
   "scripts": {
-    "start": "node -r esm ./server/bin/www",
-    "dev": "cross-env NODE_ENV=development DEBUG=configuration-migrator:* node -r esm ./server/bin/www",
+    "start": "node init && node -r esm ./server/bin/www",
+    "dev": "node init && cross-env NODE_ENV=development DEBUG=configuration-migrator:* node -r esm ./server/bin/www",
     "prod": "cross-env NODE_ENV=production node -r esm ./server/bin/www",
     "watch:dev": "nodemon",
     "lint": "eslint"
