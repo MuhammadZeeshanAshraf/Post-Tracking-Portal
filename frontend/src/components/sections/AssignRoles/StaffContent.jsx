@@ -50,7 +50,6 @@ const StaffContent = () => {
          fetchData();
     }, []);
 
-
     const openAddEditRoleModal = (data)=>{
         console.log(data)
         if(data){
